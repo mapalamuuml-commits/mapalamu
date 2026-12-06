@@ -78,7 +78,7 @@ function buildHeader() {
   $("#site-header").innerHTML = `
   <div class="topbar"><div class="container"><span>📅 1 Desember 2007</span><span>📍 Luwuk, Sulawesi Tengah</span></div></div>
   <div class="site-header"><div class="container">
-    <a class="brand" href="${B}index.html"><img src="${B}assets/images/logo-mapalamu.png" alt="Logo MAPALAMU" onerror="this.style.visibility='hidden'"><span><b>MAPALAMU</b><small>Mahasiswa Pecinta Alam<br>Universitas Muhammadiyah Luwuk</small></span></a>
+    <a class="brand" href="${B}index.html"><img src="${B}assets/images/logo-mapalamu.jpg" alt="Logo MAPALAMU" onerror="this.style.visibility='hidden'"><span><b>MAPALAMU</b><small>Mahasiswa Pecinta Alam<br>Universitas Muhammadiyah Luwuk</small></span></a>
     <button class="burger" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="nav">${items}</ul></div></div>`;
   $("#site-footer").innerHTML = `
