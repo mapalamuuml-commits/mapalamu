@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mapalamuuml-commits.github.io/mapalamu/sitemap.xml
