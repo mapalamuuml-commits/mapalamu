@@ -8,7 +8,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const SOSMED = {
   wa:        "6285166270154",                      // nomor WhatsApp penerima pesan (format 62...)
   instagram: "https://www.instagram.com/mapalamuuml?jplx=Nzg0cXB3bXFpancz&utm_source=qr",
-  facebook:  "https://www.facebook.com/",          // ganti dengan link halaman Facebook MAPALAMU
+  facebook:  "https://www.facebook.com/share/1A5jHS5xcW/?mibextid=wwXIfr",          // ganti dengan link halaman Facebook MAPALAMU
   tiktok:    "https://www.tiktok.com/@mapalamu.uml?is_from_webapp=1&sender_device=pc",
   youtube:   "https://www.youtube.com/",           // ganti dengan link kanal YouTube MAPALAMU
   peta:      "https://www.google.com/maps?q=-0.9365501,122.807682&z=17&output=embed",
