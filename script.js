@@ -7,7 +7,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 /* ---------- ALAMAT SOSMED & PETA (ganti dengan yang asli) ---------- */
 const SOSMED = {
   wa:        "6285166270154",                      // nomor WhatsApp penerima pesan (format 62...)
-  instagram: "https://www.instagram.com/mapalamu",
+  instagram: "https://www.instagram.com/mapalamuuml?jplx=Nzg0cXB3bXFpancz&utm_source=qr",
   facebook:  "https://www.facebook.com/",          // ganti dengan link halaman Facebook MAPALAMU
   tiktok:    "https://www.tiktok.com/@mapalamu",
   youtube:   "https://www.youtube.com/",           // ganti dengan link kanal YouTube MAPALAMU
