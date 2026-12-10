@@ -21,7 +21,7 @@ const ORG = {
     anggota: [{ jabatan: "Anggota", nama: "Amel Nur Fabilah", lap: "Kilat", nra: "026.143.AB" }] },
   bidang: [
     { bidang: "KABID DIKLATSAR", kabid: { nama: "Teguh Adityanto", lap: "Tebing", nra: "024.127.AB" },
-      anggota: [{ nama: "Daniel V M Dandela", lap: "Arus", nra: "024.124.AB" }] },[{nama: "Fitra Ramadhani" , lap: "Awan]
+      anggota: [{ nama: "Daniel V M Dandela", lap: "Arus", nra: "024.124.AB" }] },[{nama: "Fitra Ramadhani", lap: "awan", nra: "026.142.AB" }] },
     { bidang: "KABID KESEKRETARIATAN", kabid: { nama: "Yudha Prayogi", lap: "", nra: "" },
       anggota: [{ nama: "Zikrilah", lap: "", nra: "" }, { nama: "Sendy Rachel Tupan", lap: "", nra: "" }] },
     { bidang: "KABID HUMAS", kabid: { nama: "Desi Fajrianty", lap: "", nra: "" },
