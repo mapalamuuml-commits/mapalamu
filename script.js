@@ -18,7 +18,7 @@ const SOSMED = {
 /* ---------- DATA (placeholder – mudah diedit) ---------- */
 const NAV = [
   ["Beranda", "index.html"],
-  ["Profil Organisasi", [["Tentang MAPALAMU","pages/profil.html"],["Sejarah Organisasi","pages/sejarah.html"],["Visi dan Misi","pages/profil.html#visi"],["Pendiri Organisasi","pages/sejarah.html#pendiri"],["Struktur Pengurus","pages/pengurus.html"],["Divisi MAPALAMU","pages/divisi.html"]]],
+  ["Profil Organisasi", [["Tentang MAPALAMU","pages/profil.html"],["Sejarah Organisasi","pages/sejarah.html"],["Visi dan Misi","pages/profil.html#visi"],["Pendiri Organisasi","pages/pendiri.html"],["Struktur Pengurus","pages/pengurus.html"],["Divisi MAPALAMU","pages/divisi.html"]]],
   ["Kegiatan", [["PEDIKSABA","pages/kegiatan.html#PEDIKSABA"],["PEMANTAPAN","pages/kegiatan.html#PEMANTAPAN"],["EKSPEDISI","pages/kegiatan.html#EKSPEDISI"],["MUBES","pages/kegiatan.html#MUBES"],["MILAD","pages/kegiatan.html#MILAD"],["Pendidikan dan Pelatihan","pages/artikel.html"]]],
   ["Ekspedisi", [["Ekspedisi Gunung","pages/ekspedisi.html#Gunung Hutan"],["Ekspedisi Caving","pages/ekspedisi.html#Caving"],["Ekspedisi Rock Climbing","pages/ekspedisi.html#Rock Climbing"],["Ekspedisi Konservasi","pages/ekspedisi.html#Konservasi"],["Laporan Perjalanan","pages/ekspedisi.html"]]],
   ["Media", [["Berita Organisasi","pages/artikel.html"],["Artikel dan Materi","pages/artikel.html"],["Galeri Foto","pages/galeri.html"],["Galeri Video","pages/video.html"]]],
