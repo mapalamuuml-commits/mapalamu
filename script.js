@@ -33,13 +33,14 @@ const DIV = [
   ["⛑️","Search and Rescue","Pencarian, pertolongan, dan manajemen bencana."],
   ["🤿","Diving","Penyelaman dan pelestarian ekosistem perairan."]
 ];
+/* Foto kegiatan: taruh di assets/images/kegiatan/ lalu isi img. Kosongkan img:"" jika belum ada foto. */
 const KEG = [
-  ["PEDIKSABA","12 Okt","Pembentukan karakter mahasiswa pecinta alam."],
-  ["PEMANTAPAN","05 Okt","Peningkatan kapasitas anggota."],
-  ["EKSPEDISI","28 Sep","Menjelajahi alam Banggai."],
-  ["MUBES","15 Agu","Musyawarah Besar MAPALAMU."],
-  ["MILAD","20 Jul","Perayaan Milad MAPALAMU."]
-].map(k=>({t:k[0],d:k[1]+" (contoh)",s:k[2],kat:k[0]}));
+  { t: "PEDIKSABA",  kat: "PEDIKSABA",  d: "12 Okt (contoh)", s: "Pembentukan karakter mahasiswa pecinta alam.", img: "assets/images/kegiatan/pediksaba.jpg" },
+  { t: "PEMANTAPAN", kat: "PEMANTAPAN", d: "05 Okt (contoh)", s: "Peningkatan kapasitas anggota.",               img: "assets/images/kegiatan/pemantapan.jpg" },
+  { t: "EKSPEDISI",  kat: "EKSPEDISI",  d: "28 Sep (contoh)", s: "Menjelajahi alam Banggai.",                    img: "assets/images/kegiatan/ekspedisi.jpg" },
+  { t: "MUBES",      kat: "MUBES",      d: "15 Agu (contoh)", s: "Musyawarah Besar MAPALAMU.",                   img: "assets/images/kegiatan/mubes.jpg" },
+  { t: "MILAD",      kat: "MILAD",      d: "20 Jul (contoh)", s: "Perayaan Milad MAPALAMU.",                     img: "assets/images/kegiatan/milad.jpg" }
+];
 const EXP = [
   {n:"Ekspedisi Gunung (contoh)",kat:"Gunung Hutan",lok:"Lokasi – isi di sini",tgl:"Tanggal – isi di sini",tim:"Nama tim",s:"Deskripsi perjalanan placeholder."},
   {n:"Susur Gua (contoh)",kat:"Caving",lok:"Lokasi – isi di sini",tgl:"Tanggal – isi di sini",tim:"Nama tim",s:"Deskripsi perjalanan placeholder."},
@@ -67,7 +68,7 @@ function ph(label, i = 0, w = 640, h = 400) {
   const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='${h}'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='hsl(${hue},45%,22%)'/><stop offset='1' stop-color='hsl(${hue + 30},40%,48%)'/></linearGradient></defs><rect width='100%' height='100%' fill='url(#g)'/><path d='M0 ${h}L${w * .3} ${h * .45}L${w * .5} ${h * .7}L${w * .72} ${h * .3}L${w} ${h}Z' fill='#0b1a10' opacity='.45'/><text x='50%' y='45%' fill='#fff' opacity='.85' font-family='sans-serif' font-size='${w / 22}' text-anchor='middle'>${label.replace(/&/g, "dan").replace(/</g, "")}</text></svg>`;
   return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
 }
-const imgTag = (o, i, alt) => `<img src="${o.img ? B + o.img : ph(alt, i)}" alt="Placeholder foto: ${alt}" loading="lazy">`;
+const imgTag = (o, i, alt) => { const f = ph(alt, i); return `<img src="${o.img ? B + o.img : f}" alt="Foto: ${alt}" loading="lazy" onerror="this.onerror=null;this.src='${f.replace(/'/g, "%27")}'">`; };
 
 /* ---------- Header & Footer ---------- */
 function buildHeader() {
@@ -172,7 +173,7 @@ function renderAll() {
   const d = $("#divisi"); if (d) d.innerHTML = DIV.map(x => `<div class="card div-card reveal"><div class="ic">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p>${x[1] === "Gunung Hutan" ? `<a class="more" href="${B}pages/divisi-gunung-hutan.html">Selengkapnya</a>` : `<a class="more" href="#" data-m="${reg(x[1], "Divisi MAPALAMU", "", x[2], x[0])}">Selengkapnya</a>`}</div>`).join("");
   const k = $("#kegiatan"); if (k) {
     const home = k.dataset.limit, run = () => { const f = $("#kegFilter") ? active($("#kegFilter")) : "Semua";
-      k.innerHTML = KEG.filter(x => f === "Semua" || x.kat === f).map((x, i) => card(imgTag({}, i, x.t), x.kat, x.t, x.s, x.d, "#", reg(x.t, x.kat, x.d, x.s))).join(""); observe(); };
+      k.innerHTML = KEG.filter(x => f === "Semua" || x.kat === f).map((x, i) => card(imgTag(x, i, x.t), x.kat, x.t, x.s, x.d, "#", reg(x.t, x.kat, x.d, x.s))).join(""); observe(); };
     if ($("#kegFilter")) { filterBar($("#kegFilter"), KEG.map(x => x.kat), run); const h = decodeURIComponent(location.hash.slice(1)); if (h) { const b = $$("#kegFilter .chip").find(c => c.dataset.c === h); b?.click(); } }
     run(); }
   const e = $("#ekspedisi"); if (e) {
