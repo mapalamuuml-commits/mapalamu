@@ -20,12 +20,14 @@ const ORG = {
   bendahara: { jabatan: "Bendahara", nama: "Shindy Jesika Margareth", lap: "Savana", nra: "024.122.KSB",
     anggota: [{ jabatan: "Anggota", nama: "Amel Nur Fabilah", lap: "Kilat", nra: "026.143.AB" }] },
   bidang: [
-    { bidang: "KABID DIKLATSAR", kabid: { nama: "Teguh Adityanto", lap: "Tebing", nra: "024.127.AB" },
-      anggota: [{ nama: "Daniel V M Dandela", lap: "Arus", nra: "024.124.AB" }] },[{nama: "Fitra Ramadhani", lap: "awan", nra: "026.142.AB" }] },
+        { bidang: "KABID DIKLATSAR", kabid: { nama: "Teguh Adityanto", lap: "Tebing", nra: "024.127.AB" },
+      anggota: [
+        { nama: "Daniel V M Dandela", lap: "Arus", nra: "024.124.AB" },
+        { nama: "Fitra Ramadhani", lap: "Awan", nra: "026.142.AB" }] },
     { bidang: "KABID KESEKRETARIATAN", kabid: { nama: "Yudha Prayogi", lap: "", nra: "" },
-      anggota: [{ nama: "Zikrilah", lap: "", nra: "" }, { nama: "Sendy Rachel Tupan", lap: "", nra: "" }] },
+      anggota: [{ nama: "Zikrilah", lap: "", nra: "Mangrove" }, { nama: "Sendy Rachel Tupan", lap: "Badai", nra: "" }] },
     { bidang: "KABID HUMAS", kabid: { nama: "Desi Fajrianty", lap: "", nra: "" },
-      anggota: [{ nama: "Tesa Wulandari", lap: "", nra: "" }, { nama: "Nur Aida", lap: "", nra: "" }] },
+      anggota: [{ nama: "Tesa Wulandari", lap: "Raflesia", nra: "" }, { nama: "Nur Aida", lap: "", nra: "" }] },
     { bidang: "KABID MEDIA & KOMUNIKASI", kabid: { nama: "Fasha Maulina Putri", lap: "", nra: "" },
       anggota: [{ nama: "Tiara Anggraini Setiawan", lap: "", nra: "" }, { nama: "Okray G Porenta Sasegade", lap: "", nra: "" }] },
     { bidang: "KABID KSDA", kabid: { nama: "Valentinus Sandri Angkona", lap: "", nra: "" },
