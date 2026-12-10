@@ -38,7 +38,7 @@ const KEG = [
   { t: "PEDIKSABA",  kat: "PEDIKSABA",  d: "12 Okt (contoh)", s: "Pembentukan karakter mahasiswa pecinta alam.", img: "assets/images/kegiatan/pediksaba.jpg" },
   { t: "PEMANTAPAN", kat: "PEMANTAPAN", d: "05 Okt (contoh)", s: "Peningkatan kapasitas anggota.",               img: "assets/images/kegiatan/pemantapan.jpg" },
   { t: "EKSPEDISI",  kat: "EKSPEDISI",  d: "28 Sep (contoh)", s: "Menjelajahi alam Banggai.",                    img: "assets/images/kegiatan/ekspedisi.jpg" },
-  { t: "MUBES XIX",  kat: "MUBES",      d: "Tanggal 24 November 2026", s: "Musyawarah Besar ke-XIX MAPALAMU.",            img: "assets/images/kegiatan/mubes-xix.jpg" },
+  { t: "MUBES XIX", kat: "MUBES", d: "Tanggal – isi di sini", s: "Musyawarah Besar ke-XIX MAPALAMU.", img: "assets/images/kegiatan/mubes-xix.jpeg" },
   { t: "MILAD",      kat: "MILAD",      d: "20 Jul (contoh)", s: "Perayaan Milad MAPALAMU.",                     img: "assets/images/kegiatan/milad.jpg" }
 ];
 const EXP = [
